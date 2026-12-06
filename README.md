@@ -4,7 +4,7 @@ Records your meetings on your laptop, writes the transcript (Arabic and English)
 
 ## Download
 
-### [⬇ Download Meeting Assistant for Windows (version 0.2.0)](https://github.com/SayedJehad/meeting-assistant-releases/releases/latest/download/Meeting-Assistant-Setup-0.2.0.exe)
+### [Download Meeting Assistant for Windows (version 0.2.0)](https://github.com/SayedJehad/meeting-assistant-releases/releases/latest/download/Meeting-Assistant-Setup-0.2.0.exe)
 
 Click the link above: it downloads one file, `Meeting-Assistant-Setup-0.2.0.exe` (179 MB). That is the whole app; the rest is downloaded from inside it.
 
